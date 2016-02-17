@@ -1,5 +1,5 @@
 # Chat Wiki
-All project documentation is hosted on site, available at http://127.0.0.0/docs
+Welcome to the chat project wiki. The plan is to host all site documentation alongside the website, but until then this wiki will server as an about section. 
 
 
 # Python 3.X patch for gevent-socketio
