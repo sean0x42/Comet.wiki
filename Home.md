@@ -2,9 +2,24 @@
 Welcome to the chat project wiki. The plan is to host all site documentation alongside the website, but until then this wiki will server as an about section. 
 
 
+# Technologies Used
+__Frontend:__
+* [Mo.js](http://mojs.io/) - Javascript Motion Library
+* [JQuery]() - Javascript Framework
+* [Asual JQuery Address](http://www.asual.com/jquery/address/) - Deep Linking for JQuery
+* [Socket.io](http://socket.io/) - Sockets
+
+__Backend:__
+* [Django](https://www.djangoproject.com/) - Python Web Framework
+* [gevent](http://www.gevent.org/) - Python Networking Library
+* [greenlet](https://pypi.python.org/pypi/greenlet) - Concurrency, and a dependency of gevent.
+* [gevent-websocket](https://pypi.python.org/pypi/gevent-websocket/) - Websockets for gevent
+* [gevent-socketio](https://github.com/abourget/gevent-socketio) - Socket.io Implementation for gevent. [Python 3 patching details.](https://github.com/LuckehPickle/chat/wiki#python-3x-patch-for-gevent-socketio)
+
+
 # Python 3.X patch for gevent-socketio
 
-In order to use gevent-socketio with Python 3 you must fix some source code in the socketio python package. Below are the changes I made to add Python 3 support, but your solution may vary depending on your case. The community has been attempting to add support for Python 3 for some time, but many of their pull requests are being ignored. The below list is not very practical, so maybe someday I will fork the repository and make the changes for myself.
+The [gevent-socketio GitHub repository](https://github.com/abourget/gevent-socketio) hasn't seen much love lately, as the main developer has moved on to work on bigger and better things. As such, it hasn't received an update in quite some time. If you plan on using gevent-socketio with Python 3, you must fix some source code in the socketio package. Below is a list of the changes I made to add support for Python 3, but your solution may vary depending on your case. This isn't ground breaking by any means, since the community has been attempting to add Python 3 support for quite some time, but many of their pull requests are going on unnoticed. Maybe some day I will fork the repository and make these changes for myself.
 
 * __socketio.server__ 
   * line 108 "except error, ex:" ==> "except error as ex:"
