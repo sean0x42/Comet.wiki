@@ -13,7 +13,7 @@ __Backend (Server-side Technologies):__
 * [gevent](http://www.gevent.org/) - Python Networking Library
 * [greenlet](https://pypi.python.org/pypi/greenlet) - Concurrency, and a dependency of gevent.
 * [gevent-websocket](https://pypi.python.org/pypi/gevent-websocket/) - Websockets for gevent
-* [gevent-socketio](https://github.com/abourget/gevent-socketio) - Socket.io Implementation for gevent. [Python 3 patching details.](https://github.com/LuckehPickle/chat/wiki#python-3x-patch-for-gevent-socketio)
+* [gevent-socketio](https://github.com/abourget/gevent-socketio) - Socket.io Implementation for gevent. [Python 3 patching details.](https://github.com/LuckehPickle/chat/wiki/Chat-Wiki#python-3x-patch-for-gevent-socketio)
 
 
 # Python 3.X patch for gevent-socketio
