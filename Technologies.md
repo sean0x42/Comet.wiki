@@ -1,9 +1,9 @@
 # Technologies Used
 __Frontend (Client-side Technologies):__
-* [Mo.js](http://mojs.io/) - Javascript Motion Library
+* [Mo.js](http://mojs.io/) - Javascript Motion Library.
 * [JQuery](https://jquery.com/) - Javascript Framework
 * [Asual JQuery Address](http://www.asual.com/jquery/address/) - Deep Linking for JQuery
-* [Socket.io](http://socket.io/) - Sockets
+* [Socket.io](http://socket.io/) - Sockets interface for clients.
 
 __Backend (Server-side Technologies):__
 * [Django](https://www.djangoproject.com/) - Python Web Framework
