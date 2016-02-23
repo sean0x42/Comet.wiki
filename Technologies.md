@@ -4,6 +4,7 @@ __Frontend (Client-side Technologies):__
 * [JQuery](https://jquery.com/) - Javascript Framework
 * [Asual JQuery Address](http://www.asual.com/jquery/address/) - Deep Linking for JQuery
 * [Socket.io](http://socket.io/) - Sockets interface for clients.
+* [okayNav](https://github.com/VPenkov/okayNav) - The world's okayest responsive navigation
 
 __Backend (Server-side Technologies):__
 * [Django](https://www.djangoproject.com/) - Python Web Framework
