@@ -2,15 +2,10 @@
 __Frontend (Client-side Technologies):__
 * [Mo.js](http://mojs.io/) - Javascript Motion Library.
 * [JQuery](https://jquery.com/) - Javascript Framework
-* [Asual JQuery Address](http://www.asual.com/jquery/address/) - Deep Linking for JQuery
 * [Socket.io](http://socket.io/) - Sockets interface for clients.
-* [okayNav](https://github.com/VPenkov/okayNav) - The world's okayest responsive navigation
 
 __Backend (Server-side Technologies):__
 * [Django](https://www.djangoproject.com/) - Python Web Framework
-* [gevent](http://www.gevent.org/) - Python Networking Library
-* [greenlet](https://pypi.python.org/pypi/greenlet) - Concurrency, and a dependency of gevent.
-* [gevent-websocket](https://pypi.python.org/pypi/gevent-websocket/) - Websockets for gevent
 * [gevent-socketio](https://github.com/abourget/gevent-socketio) - Socket.io Implementation for gevent. [Python 3 patching details.](https://github.com/LuckehPickle/chat/wiki/Chat-Wiki#python-3x-patch-for-gevent-socketio)
 
 
