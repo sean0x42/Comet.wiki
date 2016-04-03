@@ -18,9 +18,11 @@ line 108 `except error, ex:` > `except error as ex:`
 
 __socketio.handler__  
 line 4 `import urlparse` > `from urllib import parse`
+line 83 `args = urlparse.parse_qs...` > `args = parse.parse_qs...`
 
 __socketio.transports__  
 line 3: `import urlparse` > `from urllib import parse`
+line 178 `args = urlparse.parse_qs...` > `args = parse.parse_qs...`
 
 __socketio.virtsocket__   
 line 365: `except (ValueError, KeyError, Exception), e:` > `except (ValueError, KeyError, Exception) as e:`
