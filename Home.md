@@ -1,7 +1,2 @@
-# Welcome
-Welcome to the Comet wiki. The plan is to host all site documentation alongside the website, but until then this wiki will serve as an about section.
-
-![](https://cometchat.cc/static/shared/img/logo.svg)
-
-# Contents
-* [Technologies Used](https://github.com/LuckehPickle/Comet/wiki/Technologies)
+# Comet Wiki
+Welcome to the Comet wiki. Note that official documentation will be created at [cometchat.cc/docs](https://cometchat.cc/docs) some time in the future. In the mean time, I'll allow community documentation to be created here (if anyone actually wants to).
